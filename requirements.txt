@@ -1,0 +1,38 @@
+# DailyChain.AI 依赖包
+
+# 核心依赖
+aiohttp>=3.9.0          # 异步 HTTP 客户端
+requests>=2.31.0        # HTTP 客户端（同步）
+feedparser>=6.0.10      # RSS 解析
+
+# 数据处理
+pandas>=2.1.0           # 数据处理（可选，用于高级分析）
+
+# LLM 客户端（根据实际使用的 API 调整）
+# Parallax 通常通过本地 API 调用，不需要额外包
+# 如果使用 HTTP API，使用上面的 aiohttp/requests
+
+# 图表生成
+matplotlib>=3.8.0       # 基础图表
+plotly>=5.18.0          # 交互式图表（可选）
+
+# Telegram 发布
+# aiohttp 已包含，无需额外包
+
+# X (Twitter) 发布（可选）
+tweepy>=4.14.0          # Twitter API 客户端
+
+# 调度（可选，用于程序内调度）
+APScheduler>=3.10.0     # 任务调度
+
+# 配置管理
+python-dotenv>=1.0.0    # 环境变量管理
+
+# 日志
+# logging 是标准库，无需额外包
+
+# 开发工具（可选）
+pytest>=7.4.0           # 测试框架
+black>=23.0.0           # 代码格式化
+flake8>=6.1.0           # 代码检查
+
